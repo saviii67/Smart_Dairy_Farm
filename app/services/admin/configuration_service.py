@@ -1,6 +1,6 @@
-from ..extensions import db
-from ..models.system_setting import SystemSetting
-from ..models.configuration_change import ConfigurationChange
+from ...extensions import db
+from ...models.system_setting import SystemSetting
+from ...models.configuration_change import ConfigurationChange
 
 
 class ConfigurationService:

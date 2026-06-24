@@ -16,7 +16,7 @@ class PipelineRun(db.Model):
     started_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
     completed_at = db.Column(db.DateTime, nullable=True)
     duration_seconds = db.Column(db.Float, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
 
     def __repr__(self):
         return f'<PipelineRun id={self.id} pipeline={self.pipeline_id} status={self.status}>'

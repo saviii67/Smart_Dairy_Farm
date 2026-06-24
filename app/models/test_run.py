@@ -18,7 +18,7 @@ class TestRun(db.Model):
     passed = db.Column(db.Integer, nullable=True)
     failed = db.Column(db.Integer, nullable=True)
     duration_seconds = db.Column(db.Float, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 

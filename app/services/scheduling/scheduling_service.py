@@ -3,7 +3,7 @@ from datetime import date
 from ...extensions import db
 from ...models.staff_schedule import StaffSchedule
 from ...models.user import User
-from ...models.role import Role
+from ...models.roles import Role
 
 
 class SchedulingService:

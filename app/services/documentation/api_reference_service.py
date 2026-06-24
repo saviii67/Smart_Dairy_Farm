@@ -1,5 +1,5 @@
-from ..extensions import db
-from ..models.api_reference import APIReference
+from ...extensions import db
+from ...models.api_reference import APIReference
 
 
 class APIReferenceService:

@@ -16,7 +16,7 @@ class JobExecution(db.Model):
     exit_code = db.Column(db.Integer, nullable=True)
     runtime_seconds = db.Column(db.Float, nullable=True)
     logs = db.Column(db.Text, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
 
     job = db.relationship('ScheduledJob', backref='executions')
 

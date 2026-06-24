@@ -1,8 +1,8 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.quality_gate import QualityGate
-from ..models.coverage_report import CoverageReport
+from ...extensions import db
+from ...models.quality_gate import QualityGate
+from ...models.coverage_report import CoverageReport
 
 
 class QualityGateService:
@@ -28,7 +28,7 @@ class QualityGateService:
                 result['reasons'].append(f'Coverage {perc} < required {gate.min_coverage}')
 
         if gate.require_tests_passed and run_id is not None:
-            from ..models.test_run import TestRun
+            from ...models.test_run import TestRun
             tr = TestRun.query.get(run_id)
             if tr and tr.failed and tr.failed > 0:
                 result['passed'] = False

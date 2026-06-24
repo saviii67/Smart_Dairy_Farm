@@ -4,7 +4,7 @@ from ...services.analytics.dashboard_service import DashboardService
 from ...services.analytics.prediction_service import PredictionService
 from ...services.analytics.ranking_service import RankingService
 from ...services.analytics.scorecard_service import ScorecardService
-from ...services.analytics.time_series_service import TimeSeriesService
+from ...services.analytics.time_series_service import TimeSeriesAnalyticsService
 
 
 @bp.route('/analytics/dashboards', methods=['GET'])

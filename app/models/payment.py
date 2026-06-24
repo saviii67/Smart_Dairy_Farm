@@ -16,7 +16,7 @@ class Payment(db.Model):
     payment_method = db.Column(db.String(100), nullable=True)
     payment_reference = db.Column(db.String(200), nullable=True)
     status = db.Column(db.String(50), default='completed', nullable=False)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     created_by_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)

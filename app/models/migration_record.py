@@ -15,7 +15,7 @@ class MigrationRecord(db.Model):
     applied_by = db.Column(db.String(200), nullable=True)
     status = db.Column(db.String(50), nullable=False, default='applied')
     direction = db.Column(db.String(10), nullable=False, default='upgrade')
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 

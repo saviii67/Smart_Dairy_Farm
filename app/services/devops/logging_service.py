@@ -1,7 +1,7 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.system_log import SystemLog
+from ...extensions import db
+from ...models.system_log import SystemLog
 
 
 class LoggingService:

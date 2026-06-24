@@ -1,8 +1,8 @@
 from datetime import datetime
 import psutil
 
-from ..extensions import db
-from ..models.service_monitor import ServiceMonitor
+from ...extensions import db
+from ...models.service_monitor import ServiceMonitor
 
 
 class MonitoringService:

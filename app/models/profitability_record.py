@@ -16,7 +16,7 @@ class ProfitabilityRecord(db.Model):
     revenue = db.Column(db.Float, nullable=False, default=0.0)
     expenses = db.Column(db.Float, nullable=False, default=0.0)
     profit = db.Column(db.Float, nullable=False, default=0.0)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     calculated_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)

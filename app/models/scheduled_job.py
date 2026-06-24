@@ -16,7 +16,7 @@ class ScheduledJob(db.Model):
     last_run_at = db.Column(db.DateTime, nullable=True)
     next_run_at = db.Column(db.DateTime, nullable=True)
     retry_policy = db.Column(db.JSON, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     created_by_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)

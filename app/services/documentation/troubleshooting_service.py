@@ -1,5 +1,5 @@
-from ..extensions import db
-from ..models.troubleshooting_guide import TroubleshootingGuide
+from ...extensions import db
+from ...models.troubleshooting_guide import TroubleshootingGuide
 
 
 class TroubleshootingService:

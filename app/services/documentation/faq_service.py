@@ -1,5 +1,5 @@
-from ..extensions import db
-from ..models.faq_entry import FAQEntry
+from ...extensions import db
+from ...models.faq_entry import FAQEntry
 
 
 class FAQService:

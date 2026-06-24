@@ -1,8 +1,8 @@
 from flask import jsonify, request
 from . import bp
-from ...services.milking.session_service import SessionService
-from ...services.milking.quality_service import QualityService
-from ...services.milking.analytics_service import AnalyticsService
+from ...services.milking.session_service import MilkingSessionService
+from ...services.milking.quality_service import MilkQualityService
+from ...services.milking.analytics_service import ProductionAnalyticsService
 
 
 @bp.route('/milking-sessions', methods=['GET'])

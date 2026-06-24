@@ -1,9 +1,9 @@
 from datetime import datetime, timedelta
 
-from ..extensions import db
-from ..models.scheduled_report import ScheduledReport
-from ..models.report import Report
-from ..models.report_template import ReportTemplate
+from ...extensions import db
+from ...models.scheduled_report import ScheduledReport
+from ...models.report import Report
+from ...models.report_template import ReportTemplate
 from .report_service import ReportService
 
 

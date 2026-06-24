@@ -16,7 +16,7 @@ class SessionEvent(db.Model):
     source_ip = db.Column(db.String(100), nullable=True)
     user_agent = db.Column(db.String(255), nullable=True)
     message = db.Column(db.Text, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 

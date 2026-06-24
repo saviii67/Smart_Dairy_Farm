@@ -1,8 +1,8 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.expense_record import ExpenseRecord
-from ..models.user import User
+from ...extensions import db
+from ...models.expense_record import ExpenseRecord
+from ...models.user import User
 
 
 class ExpenseService:

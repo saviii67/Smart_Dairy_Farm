@@ -1,5 +1,5 @@
-from ..extensions import db
-from ..models.user_guide import UserGuide
+from ...extensions import db
+from ...models.user_guide import UserGuide
 
 
 class UserGuideService:

@@ -1,7 +1,7 @@
-from ..extensions import db
-from ..models.user import User
-from ..models.roles import Role
-from ..models.audit_log import AuditLog
+from ...extensions import db
+from ...models.user import User
+from ...models.roles import Role
+from ...models.audit_log import AuditLog
 
 
 class AdminService:

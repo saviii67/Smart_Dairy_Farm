@@ -20,7 +20,7 @@ class Invoice(db.Model):
     currency = db.Column(db.String(10), default='USD', nullable=False)
     status = db.Column(db.String(50), default='pending', nullable=False)
     notes = db.Column(db.Text, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     created_by_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)

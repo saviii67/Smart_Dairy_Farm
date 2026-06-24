@@ -1,6 +1,6 @@
-from ..extensions import db
-from ..models.session_event import SessionEvent
-from ..models.user import User
+from ...extensions import db
+from ...models.session_event import SessionEvent
+from ...models.user import User
 
 
 class SessionService:

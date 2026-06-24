@@ -14,7 +14,7 @@ class DeploymentRecord(db.Model):
     deployed_by = db.Column(db.String(200), nullable=True)
     status = db.Column(db.String(50), nullable=False, default='deployed')
     notes = db.Column(db.Text, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 

@@ -1,12 +1,12 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.document import Document
-from ..models.user_guide import UserGuide
-from ..models.api_reference import APIReference
-from ..models.faq_entry import FAQEntry
-from ..models.onboarding_guide import OnboardingGuide
-from ..models.troubleshooting_guide import TroubleshootingGuide
+from ...extensions import db
+from ...models.document import Document
+from ...models.user_guide import UserGuide
+from ...models.api_reference import APIReference
+from ...models.faq_entry import FAQEntry
+from ...models.onboarding_guide import OnboardingGuide
+from ...models.troubleshooting_guide import TroubleshootingGuide
 
 
 class DocumentationService:

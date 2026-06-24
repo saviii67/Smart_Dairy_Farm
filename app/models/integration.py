@@ -12,7 +12,7 @@ class Integration(db.Model):
     name = db.Column(db.String(200), nullable=False, unique=True)
     integration_type = db.Column(db.String(100), nullable=False)
     provider = db.Column(db.String(100), nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     active = db.Column(db.Boolean, default=True, nullable=False)
     config = db.Column(db.JSON, nullable=True)
     last_synced_at = db.Column(db.DateTime, nullable=True)

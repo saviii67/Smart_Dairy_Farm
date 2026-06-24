@@ -1,6 +1,6 @@
 from flask import jsonify, request
 from . import bp
-from ...services.telemetry.processing_service import ProcessingService
+from ...services.telemetry.processing_service import TelemetryProcessingService
 
 
 @bp.route('/telemetry', methods=['GET'])

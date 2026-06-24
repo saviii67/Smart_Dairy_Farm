@@ -1,7 +1,7 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.coverage_report import CoverageReport
+from ...extensions import db
+from ...models.coverage_report import CoverageReport
 
 
 class CoverageService:

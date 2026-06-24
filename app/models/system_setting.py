@@ -13,7 +13,7 @@ class SystemSetting(db.Model):
     value = db.Column(db.Text, nullable=True)
     description = db.Column(db.Text, nullable=True)
     category = db.Column(db.String(100), nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     active = db.Column(db.Boolean, default=True, nullable=False)
     updated_by_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=True)
 

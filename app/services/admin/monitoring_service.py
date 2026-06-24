@@ -1,5 +1,5 @@
-from ..models.system_health_check import SystemHealthCheck
-from ..models.audit_log import AuditLog
+from ...models.system_health_check import SystemHealthCheck
+from ...models.audit_log import AuditLog
 
 
 class MonitoringService:

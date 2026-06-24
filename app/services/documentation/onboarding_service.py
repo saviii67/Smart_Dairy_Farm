@@ -1,5 +1,5 @@
-from ..extensions import db
-from ..models.onboarding_guide import OnboardingGuide
+from ...extensions import db
+from ...models.onboarding_guide import OnboardingGuide
 
 
 class OnboardingService:

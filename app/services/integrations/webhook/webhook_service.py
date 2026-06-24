@@ -1,8 +1,8 @@
 from datetime import datetime
 
-from ...extensions import db
-from ...models.webhook import Webhook
-from ...models.integration_log import IntegrationLog
+from ....extensions import db
+from ....models.webhook import Webhook
+from ....models.integration_log import IntegrationLog
 
 
 class WebhookService:

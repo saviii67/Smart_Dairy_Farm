@@ -15,7 +15,7 @@ class ExportJob(db.Model):
     storage_path = db.Column(db.String(512), nullable=True)
     file_url = db.Column(db.String(512), nullable=True)
     status = db.Column(db.String(50), nullable=False, default='pending')
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     error_message = db.Column(db.Text, nullable=True)
     started_at = db.Column(db.DateTime, nullable=True)
     completed_at = db.Column(db.DateTime, nullable=True)

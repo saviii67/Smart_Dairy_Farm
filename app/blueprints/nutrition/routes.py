@@ -1,9 +1,9 @@
 from flask import jsonify, request
 from . import bp
 from ...services.nutrition.feed_library_service import FeedLibraryService
-from ...services.nutrition.ration_service import RationService
-from ...services.nutrition.schedule_service import ScheduleService
-from ...services.nutrition.consumption_service import ConsumptionService
+from ...services.nutrition.ration_service import RationFormulationService
+from ...services.nutrition.schedule_service import FeedScheduleService
+from ...services.nutrition.consumption_service import FeedConsumptionService
 
 
 @bp.route('/feeds', methods=['GET'])

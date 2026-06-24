@@ -1,10 +1,10 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.test_suite import TestSuite
-from ..models.test_case import TestCase
-from ..models.test_run import TestRun
-from ..models.test_result import TestResult
+from ...extensions import db
+from ...models.test_suite import TestSuite
+from ...models.test_case import TestCase
+from ...models.test_run import TestRun
+from ...models.test_result import TestResult
 
 
 class TestService:

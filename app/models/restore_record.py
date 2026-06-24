@@ -15,7 +15,7 @@ class RestoreRecord(db.Model):
     status = db.Column(db.String(50), nullable=False, default='pending')
     verified = db.Column(db.Boolean, default=False, nullable=False)
     verification_message = db.Column(db.Text, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     initiated_by_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=True)
 
     backup = db.relationship('BackupRecord', backref='restore_records')

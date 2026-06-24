@@ -5,7 +5,7 @@ from ..models.user import ROLE_CHOICES
 
 
 class LoginForm(FlaskForm):
-    email = StringField('Email', validators=[DataRequired(), Email(), Length(max=255)])
+    email = StringField('Email', validators=[DataRequired(), Length(max=255)])
     password = PasswordField('Password', validators=[DataRequired()])
     remember = BooleanField('Remember me')
     submit = SubmitField('Sign In')

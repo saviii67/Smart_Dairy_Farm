@@ -1,8 +1,8 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.income_record import IncomeRecord
-from ..models.user import User
+from ...extensions import db
+from ...models.income_record import IncomeRecord
+from ...models.user import User
 
 
 class IncomeService:

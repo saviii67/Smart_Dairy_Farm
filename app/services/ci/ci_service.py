@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from ..extensions import db
+from ...extensions import db
 from .test_service import TestService
 from .coverage_service import CoverageService
 from .quality_gate_service import QualityGateService

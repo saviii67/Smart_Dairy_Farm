@@ -1,10 +1,10 @@
 from datetime import date
 
-from ..models.profitability_record import ProfitabilityRecord
-from ..models.income_record import IncomeRecord
-from ..models.expense_record import ExpenseRecord
-from ..models.invoice import Invoice
-from ..models.payment import Payment
+from ...models.profitability_record import ProfitabilityRecord
+from ...models.income_record import IncomeRecord
+from ...models.expense_record import ExpenseRecord
+from ...models.invoice import Invoice
+from ...models.payment import Payment
 
 
 class ProfitabilityService:

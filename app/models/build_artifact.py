@@ -14,7 +14,7 @@ class BuildArtifact(db.Model):
     artifact_type = db.Column(db.String(100), nullable=True)
     location = db.Column(db.String(1000), nullable=True)
     size_bytes = db.Column(db.BigInteger, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 
     def __repr__(self):

@@ -1,9 +1,9 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.invoice import Invoice
-from ..models.payment import Payment
-from ..models.user import User
+from ...extensions import db
+from ...models.invoice import Invoice
+from ...models.payment import Payment
+from ...models.user import User
 
 
 class BillingService:

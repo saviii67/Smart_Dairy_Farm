@@ -1,5 +1,5 @@
-from ..extensions import db
-from ..models.audit_log import AuditLog
+from ...extensions import db
+from ...models.audit_log import AuditLog
 
 
 class AuditService:

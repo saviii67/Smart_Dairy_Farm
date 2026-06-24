@@ -1,7 +1,7 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.migration_record import MigrationRecord
+from ...extensions import db
+from ...models.migration_record import MigrationRecord
 
 
 class MigrationService:

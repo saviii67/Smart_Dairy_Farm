@@ -19,7 +19,7 @@ class BackupRecord(db.Model):
     checksum = db.Column(db.String(255), nullable=True)
     encrypted = db.Column(db.Boolean, default=False, nullable=False)
     retention_until = db.Column(db.DateTime, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     initiated_by_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=True)
 
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)

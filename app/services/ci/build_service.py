@@ -1,8 +1,8 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.build_artifact import BuildArtifact
-from ..models.pipeline_run import PipelineRun
+from ...extensions import db
+from ...models.build_artifact import BuildArtifact
+from ...models.pipeline_run import PipelineRun
 
 
 class BuildService:

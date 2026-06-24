@@ -1,24 +1,17 @@
-from flask import jsonify, request
+from flask import render_template
+from flask_login import login_required
 from . import bp
 
 
-@bp.route('/cows', methods=['GET'])
-def list_cows():
-    return jsonify({'message': 'list cows placeholder'})
+@bp.route('/farm/herds')
+@login_required
+def herd_dashboard():
+    # Placeholder farm/herd management landing page
+    return render_template('farm_herd/herd_dashboard.html')
 
 
-@bp.route('/cows', methods=['POST'])
-def create_cow():
-    payload = request.json or {}
-    return jsonify({'message': 'create cow placeholder', 'payload': payload}), 201
-
-
-@bp.route('/herds', methods=['GET'])
-def list_herds():
-    return jsonify({'message': 'list herds placeholder'})
-
-
-@bp.route('/herds', methods=['POST'])
-def create_herd():
-    payload = request.json or {}
-    return jsonify({'message': 'create herd placeholder', 'payload': payload}), 201
+@bp.route('/farm/herds/new')
+@login_required
+def new_herd():
+    # Placeholder for adding a new herd or animal profile
+    return render_template('farm_herd/new_herd.html')

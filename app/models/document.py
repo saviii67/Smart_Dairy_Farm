@@ -14,7 +14,7 @@ class Document(db.Model):
     category = db.Column(db.String(100), nullable=False)
     subtype = db.Column(db.String(100), nullable=True)
     content = db.Column(db.Text, nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     version = db.Column(db.String(50), nullable=True)
     published = db.Column(db.Boolean, default=True, nullable=False)
     created_by_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=True)

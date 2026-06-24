@@ -1,8 +1,8 @@
 from datetime import datetime
 
-from ..extensions import db
-from ..models.deployment_record import DeploymentRecord
-from ..models.system_log import SystemLog
+from ...extensions import db
+from ...models.deployment_record import DeploymentRecord
+from ...models.system_log import SystemLog
 
 
 class DeploymentService:

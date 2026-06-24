@@ -13,7 +13,7 @@ class SystemLog(db.Model):
     level = db.Column(db.String(50), nullable=False, default='info')
     message = db.Column(db.Text, nullable=False)
     source = db.Column(db.String(200), nullable=True)
-    metadata = db.Column(db.JSON, nullable=True)
+    meta_data = db.Column(db.JSON, nullable=True)
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 
     def __repr__(self):
