@@ -5,7 +5,7 @@ from ...services.integrations.api_service import ApiService
 from ...services.integrations.integration_service import IntegrationService
 from ...services.integrations.sync_service import SyncService
 from ...services.integrations.webhook.webhook_service import WebhookService
-
+from ...models.sync_job import SyncJob
 
 def authenticate_request():
     api_key = request.headers.get('X-API-KEY')
@@ -93,4 +93,15 @@ def sync_jobs():
     api_key = authenticate_request()
     if not api_key:
         return jsonify({'error': 'Unauthorized'}), 401
-    return jsonify({'message': 'Sync job listing placeholder'})
+
+    jobs = SyncJob.query.all()
+
+    return jsonify([
+        {
+            "id": job.id,
+            "job_type": job.job_type,
+            "status": job.status,
+            "attempt_count": job.attempt_count
+        }
+        for job in jobs
+    ])

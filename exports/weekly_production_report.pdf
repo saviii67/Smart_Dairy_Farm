@@ -1,0 +1,9 @@
+PDF export placeholder for report: Weekly Production Report
+Report type: production
+Status: completed
+Summary data:
+{
+  "report_type": "production",
+  "record_count": 0,
+  "total_yield_liters": 0
+}

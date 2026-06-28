@@ -1,7 +1,35 @@
 {% extends 'auth/base.html' %}
+
 {% block title %}Farm & Herd Management{% endblock %}
+
 {% block content %}
-  <h2>Farm & Herd Management</h2>
-  <p>Foundation placeholder for farm records, herd records, cow profiles, and ownership/location mapping.</p>
-  <p>Future implementation will include animal profile lists, ownership assignment, and breed library integration.</p>
+
+<h2>Farm & Herd Management</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Animal ID</th>
+            <th>RFID</th>
+            <th>Gender</th>
+            <th>Location</th>
+            <th>Active</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for cow in cows %}
+        <tr>
+            <td>{{ cow.id }}</td>
+            <td>{{ cow.animal_id }}</td>
+            <td>{{ cow.rfid_number }}</td>
+            <td>{{ cow.gender }}</td>
+            <td>{{ cow.location }}</td>
+            <td>{{ cow.active }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
 {% endblock %}
+

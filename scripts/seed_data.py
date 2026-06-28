@@ -16,6 +16,7 @@ from app.models.cow import Cow
 from app.models.device import Device
 from app.models.disease import Disease
 from app.models.expense_record import ExpenseRecord
+from app.models.export_job import ExportJob
 from app.models.feed import Feed
 from app.models.feed_consumption import FeedConsumption
 from app.models.feed_schedule import FeedSchedule
@@ -32,6 +33,7 @@ from app.models.purchase_order import PurchaseOrder
 from app.models.purchase_order_item import PurchaseOrderItem
 from app.models.ration_formulation import RationFormulation
 from app.models.ration_ingredient import RationIngredient
+from app.models.report import Report
 from app.models.roles import Role
 from app.models.sensor_data import SensorData
 from app.models.task import Task
@@ -605,6 +607,24 @@ def seed_billing(users, sessions):
             'status': 'recorded',
         },
     )
+    report, _created = get_or_create(
+    Report,
+    name='Daily Milk Production',
+    report_type='milk',
+    defaults={
+        'status': 'completed'
+    },
+)
+
+    get_or_create(
+    ExportJob,
+    report_id=report.id,
+    file_name='daily_milk_report.pdf',
+    defaults={
+        'export_format': 'pdf',
+        'status': 'completed'
+    },
+)
 
 
 def seed_all():

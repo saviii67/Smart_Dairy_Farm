@@ -1,7 +1,29 @@
 {% extends 'auth/base.html' %}
+
 {% block title %}User Management{% endblock %}
+
 {% block content %}
-  <h2>User Management</h2>
-  <p>Placeholder page for staff assignments, user administration, and role management.</p>
-  <p>Future implementation will include user listing, role editing, and assignment controls.</p>
+
+<h2>User Management</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Email</th>
+            <th>Role</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for user in users %}
+        <tr>
+            <td>{{ user.id }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.role }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
 {% endblock %}
+
